@@ -1,0 +1,1 @@
+The infographics are the main structure of the Artifact as of the time of writing. A campus map, RAP information, weather readout and a news scroller are the current base features but we also have a calendar, Fezzik, and a satellite viewer.

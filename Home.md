@@ -8,9 +8,9 @@ Its intent is to enhance our own college experience by providing an avenue for b
 * Something that we and future resident can feel proud of
 * An extension of our existing Community Center giving us a defined focal point
 
----
-
 For this project we will be using Microsoft Kinetic in combination with a near-throw project in order to have a wall function as what essentially will be a giant touchscreen. All software for games, graphics and information will be written by students using primarily Unity3d and the Microsoft Kinect SDK.
+
+---
 
 # Games
 

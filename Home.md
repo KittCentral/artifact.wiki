@@ -18,10 +18,14 @@ It will include a main page which is to open on startup complete with local weat
 
  [[Games|games]]
 
+---
+
 # Infographics
 
 As for the information we would like to be able to access quickly and flexibly due to liability issues we would like to stay away from unrestricted Internet access. As an alternative we will be attempting to use programs that take advantage of systems such as RSS feeds or even more complex ones like REST or SOAP. Alternatively much of our information could be written ourselves which isn't exactly an efficient method but is at least viable in non-dynamic settings
 
  [[Infographics|infographics]]
+
+---
 
 Our project is currently quite small but it is making a lot of headway. We really do only work on this during our spare time which since this is college isn't much. Regardless we like to remind anyone outside of our programs interested in our project that while we would very much appreciate your input, support, questions, or advice, we can not accept any code from anyone unless it is fully understood and rewritten by one of us.
